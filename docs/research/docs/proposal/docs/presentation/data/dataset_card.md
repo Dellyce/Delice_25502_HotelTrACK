@@ -7,7 +7,7 @@
 | Licence | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); confirm on the Kaggle page |
 | Format | CSV, one header row, comma-separated |
 | Size | 119,390 records, 32 columns (about 16.9 MB) |
-| Date collected | 15 December 2026 |
+| Date collected | [write the date you downloaded it] |
 | Raw file | `data/raw/hotel_bookings.csv` (never edited) |
 | One record | One hotel booking: who booked (as codes), when, for how long, how it was booked, and how it ended |
 | Period | Arrivals from July 2015 to August 2017 |
